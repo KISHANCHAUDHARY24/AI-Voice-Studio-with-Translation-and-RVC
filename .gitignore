@@ -1,0 +1,22 @@
+# Environments
+venv/
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Audio Files (Temp data)
+temp/
+*.wav
+*.mp3
+*.mp4
+
+# AI Models (They are too big for GitHub)
+weights/*.pth
+weights/*.index
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
